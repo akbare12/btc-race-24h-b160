@@ -18,4 +18,4 @@ Vol-scaled true-anchor washout sniper for the 24h BTC race: it waits for a deep,
 
 ## Grade
 
-- Grade-local (driver process): pending
+- Grade-local (driver process): +$9.092245, 4 trades, win rate 100%, max DD 0.61%, 0 rejected, fee $0.519742 (2x fees +$8.569175), action_log aeece591, commit cc379daf7a14b751efd1f8bad60a74a12dca8e8d, L1 regrade reproduced byte for byte
